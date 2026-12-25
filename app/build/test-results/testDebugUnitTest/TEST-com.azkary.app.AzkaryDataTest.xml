@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.azkary.app.AzkaryDataTest" tests="27" skipped="0" failures="0" errors="0" timestamp="2026-10-23T22:53:40" hostname="LAPTOP-FRC84VKS" time="0.129">
+  <properties/>
+  <testcase name="testKahfResetOnFridayFajrOnly" classname="com.azkary.app.AzkaryDataTest" time="0.048"/>
+  <testcase name="testDailyVerseYearBoundaryTransition" classname="com.azkary.app.AzkaryDataTest" time="0.002"/>
+  <testcase name="testHidingCompletedDhikrItem" classname="com.azkary.app.AzkaryDataTest" time="0.012"/>
+  <testcase name="testMorningAdhkarResetAtFajr" classname="com.azkary.app.AzkaryDataTest" time="0.004"/>
+  <testcase name="testQuranicPassagesIntegrity" classname="com.azkary.app.AzkaryDataTest" time="0.01"/>
+  <testcase name="testNoSadaqaAllahInBedtimeAdhkar" classname="com.azkary.app.AzkaryDataTest" time="0.005"/>
+  <testcase name="testSurahCompletionKeys" classname="com.azkary.app.AzkaryDataTest" time="0.001"/>
+  <testcase name="testDailyVerseCollectionValid" classname="com.azkary.app.AzkaryDataTest" time="0.018"/>
+  <testcase name="testRenewalBoundaryLogic" classname="com.azkary.app.AzkaryDataTest" time="0.001"/>
+  <testcase name="testAllCategoriesHaveItems" classname="com.azkary.app.AzkaryDataTest" time="0.001"/>
+  <testcase name="testMissedResetHandling" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testDhikrIDsAreUnique" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testCategoriesNotEmpty" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testPrayerTimeCalculationAstronomical" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testRenewalAndRestoration" classname="com.azkary.app.AzkaryDataTest" time="0.001"/>
+  <testcase name="testIndependentSurahs" classname="com.azkary.app.AzkaryDataTest" time="0.01"/>
+  <testcase name="testSleepTasbeehCompletionAndHiding" classname="com.azkary.app.AzkaryDataTest" time="0.002"/>
+  <testcase name="testCompletingAllItemsInCategory" classname="com.azkary.app.AzkaryDataTest" time="0.001"/>
+  <testcase name="testFridayDateHelper" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testDhikrItemsValid" classname="com.azkary.app.AzkaryDataTest" time="0.001"/>
+  <testcase name="testSearchFiltering" classname="com.azkary.app.AzkaryDataTest" time="0.002"/>
+  <testcase name="testSleepAdhkarTwelveItems" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testIndependentCategoryState" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testPersistenceAfterReopening" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testDailyVerseRotationAcrossDates" classname="com.azkary.app.AzkaryDataTest" time="0.001"/>
+  <testcase name="testDailyVerseStabilityThroughoutSameDay" classname="com.azkary.app.AzkaryDataTest" time="0.0"/>
+  <testcase name="testTasbeehPhrasesValid" classname="com.azkary.app.AzkaryDataTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+color accent_gold
+color background_dark
+color background_light
+color card_bg_dark
+color card_bg_light
+color primary
+color primary_variant
+color secondary
+color secondary_variant
+color surface_dark
+color surface_light
+color text_primary_dark
+color text_primary_light
+color text_secondary_dark
+color text_secondary_light
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string after_prayer_azkar
+string app_name
+string app_name_en
+string electronic_tasbeeh
+string evening_azkar
+string favorites
+string morning_azkar
+string mosque_azkar
+string quranic_duas
+string search
+string settings
+string sleep_azkar
+string waking_azkar
+style Theme.Azkary
